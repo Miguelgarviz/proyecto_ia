@@ -49,66 +49,184 @@
 
         (estan_unidas c1 c2)
         (estan_unidas c1 c4)
+
+        (estan_unidas c2 c1)
         (estan_unidas c2 c3)
         (estan_unidas c2 c5)
+
+        (estan_unidas c3 c2)
         (estan_unidas c3 c6)
+
+        (estan_unidas c4 c1)
         (estan_unidas c4 c5)
         (estan_unidas c4 c7)
+
+        (estan_unidas c5 c2)
+        (estan_unidas c5 c4)
         (estan_unidas c5 c6)
         (estan_unidas c5 c8)
+
+        (estan_unidas c6 c3)
+        (estan_unidas c6 c5)
         (estan_unidas c6 c9)
+
+        (estan_unidas c7 c4)
         (estan_unidas c7 c8)
         (estan_unidas c7 c12)
+
+        (estan_unidas c8 c5)
+        (estan_unidas c8 c7)
         (estan_unidas c8 c9)
         (estan_unidas c8 c13)
+
+        (estan_unidas c9 c6)
+        (estan_unidas c9 c8)
         (estan_unidas c9 c14)
+
         (estan_unidas c10 c11)
         (estan_unidas c10 c18)
+
+        (estan_unidas c11 c10)
         (estan_unidas c11 c12)
         (estan_unidas c11 c19)
+
+        (estan_unidas c12 c7)
+        (estan_unidas c12 c11)
         (estan_unidas c12 c13)
         (estan_unidas c12 c20)
+
+        (estan_unidas c13 c8)
+        (estan_unidas c13 c12)
         (estan_unidas c13 c14)
         (estan_unidas c13 c21)
+
+        (estan_unidas c14 c9)
+        (estan_unidas c14 c13)
         (estan_unidas c14 c15)
         (estan_unidas c14 c22)
+
+        (estan_unidas c15 c14)
         (estan_unidas c15 c16)
         (estan_unidas c15 c23)
+
+        (estan_unidas c16 c15)
         (estan_unidas c16 c17)
         (estan_unidas c16 c24)
+
+        (estan_unidas c17 c16)
         (estan_unidas c17 c25)
+
+        (estan_unidas c18 c10)
         (estan_unidas c18 c19)
         (estan_unidas c18 c26)
+
+        (estan_unidas c19 c11)
+        (estan_unidas c19 c18)
         (estan_unidas c19 c20)
         (estan_unidas c19 c27)
-        (estan_unidas c20 c28)
+
+        (estan_unidas c20 c12)
+        (estan_unidas c20 c19)
         (estan_unidas c20 c21)
+        (estan_unidas c20 c28)
+
+        (estan_unidas c21 c13)
+        (estan_unidas c21 c20)
         (estan_unidas c21 c22)
         (estan_unidas c21 c29)
+
+        (estan_unidas c22 c14)
+        (estan_unidas c22 c21)
         (estan_unidas c22 c23)
         (estan_unidas c22 c30)
+
+        (estan_unidas c23 c15)
+        (estan_unidas c23 c22)
         (estan_unidas c23 c24)
         (estan_unidas c23 c31)
+
+        (estan_unidas c24 c16)
+        (estan_unidas c24 c23)
         (estan_unidas c24 c25)
         (estan_unidas c24 c32)
+
+        (estan_unidas c25 c17)
+        (estan_unidas c25 c24)
         (estan_unidas c25 c33)
+
+        (estan_unidas c26 c18)
         (estan_unidas c26 c27)
+
+        (estan_unidas c27 c19)
+        (estan_unidas c27 c26)
         (estan_unidas c27 c28)
+
+        (estan_unidas c28 c20)
+        (estan_unidas c28 c27)
         (estan_unidas c28 c29)
         (estan_unidas c28 c34)
+
+        (estan_unidas c29 c21)
+        (estan_unidas c29 c28)
         (estan_unidas c29 c30)
         (estan_unidas c29 c35)
+
+        (estan_unidas c30 c22)
+        (estan_unidas c30 c29)
         (estan_unidas c30 c31)
         (estan_unidas c30 c36)
+
+        (estan_unidas c31 c23)
+        (estan_unidas c31 c30)
         (estan_unidas c31 c32)
+
+        (estan_unidas c32 c24)
+        (estan_unidas c32 c31)
         (estan_unidas c32 c33)
+
+        (estan_unidas c33 c25)
+        (estan_unidas c33 c32)
+
+        (estan_unidas c34 c28)
         (estan_unidas c34 c35)
         (estan_unidas c34 c37)
+
+        (estan_unidas c35 c29)
+        (estan_unidas c35 c34)
         (estan_unidas c35 c36)
         (estan_unidas c35 c38)
+
+        (estan_unidas c36 c30)
+        (estan_unidas c36 c35)
         (estan_unidas c36 c39)
+
+        (estan_unidas c37 c34)
         (estan_unidas c37 c38)
+
+        (estan_unidas c38 c35)
+        (estan_unidas c38 c37)
         (estan_unidas c38 c39)
+
+        (estan_unidas c39 c36)
+        (estan_unidas c39 c38)
+
+        (puede_saltar c2 c5 c8)
+        (puede_saltar c8 c5 c2)
+
+        (puede_saltar c19 c20 c21)
+        (puede_saltar c21 c20 c19)
+        
+        (puede_saltar c8 c13 c21)
+        (puede_saltar c21 c13 c8)
+
+        (puede_saltar c23 c22 c21)
+        (puede_saltar c21 c22 c23)
+
+        (puede_saltar c35 c29 c21)
+        (puede_saltar c21 c29 c35)
+
+        (puede_saltar c25 c24 c23)
+        (puede_saltar c23 c24 c25)
     )
     (:goal (and
         (not (hay_ficha c1))
